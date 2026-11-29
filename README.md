@@ -19,9 +19,10 @@ Claude Code instructions for your Rails project (`CLAUDE.md` and the `.claude/` 
 3. Check that it worked:
 
    ```bash
-   ls -a .claude/rules    # should list 5 .md files
-   git status             # should show CLAUDE.md and .claude/ as new files
+   [ -f CLAUDE.md ] && [ -f .claude/settings.json ] && [ -d .claude/rules ] && echo "OK: Claude files are installed" || echo "ERROR: Claude files are missing. Are you in your project folder?"
    ```
+
+   You should see `OK: Claude files are installed`.
 
 4. Commit and push:
 
