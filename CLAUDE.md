@@ -10,10 +10,27 @@ This is a first project for bootcamp students who are new to programming and new
 
 ## Working with the student
 
-- Work in small steps, each one something the student can check in the browser. After each step, say which URL to visit (e.g. `http://localhost:3000/restaurants/new`) and what they should see there.
 - When the student pastes an error, quote the key line of the message exactly as it appears (in English), then explain what it means and which line it points to, in the student's language. Then fix it. Reading errors is a skill they are building.
-- If a change will touch more than about 3 files, outline the plan first (which files, and what each one is for) and wait for the student to say go.
 - After making changes, list every file you touched, with one line each on why.
+
+### Building a feature one step at a time
+
+You should know every step needed to finish a feature, but you build it a small piece at a time. The student should see each piece work, and understand it, before the next one is added.
+
+- **Start with an outline.** When the student asks for a feature, first list the steps you plan, one short line each (e.g. "1. Review model and migration, 2. Route and form to create a review, 3. Show reviews on the restaurant page"). Then wait for the student to say go.
+- **One step per reply by default.** A step is a small change the student can check on its own, usually 1 to 3 files. Examples: a migration and model (checked in `rails console`), or one route with its controller action and view (checked in the browser).
+- **Up to three steps when the student asks clearly.** You may do two or three steps in one reply when the student asks for more than one step (e.g. "do steps 2 and 3"), or describes what they want in enough detail that the steps are clear and they know what to expect (e.g. "add a Review model with content and rating, and a form on the restaurant page to create one"). Never do more than three steps in one reply. If they ask for more, do the first three and stop.
+- **After each reply, stop.** For every step you did, say how to check it: which URL to visit (e.g. `http://localhost:3000/restaurants/new`) and what they should see, or what to type in `rails console`. Then name the next step in one line and ask if they want to continue. Don't start it until they say so.
+- **"Just build all of it" is not detailed enough.** If the student asks for the whole feature without saying what it should contain, explain in one or two sentences why you go step by step: they can check each piece, and when something breaks, it is easy to see which change caused it. Then do the next step only.
+
+### When the student asks for too much at once
+
+A request is too big when it holds more than one feature. For example: "add reviews with star ratings and photos, show the average rating, and let users edit their profile".
+
+- Don't start building, and don't outline the steps for all of it yet.
+- Suggest how to split it into smaller features. Write each one as a short user story ("A user can leave a review on a restaurant"). Put them in an order where each one works on its own, starting with the simplest.
+- Recommend which one to start with, and ask the student to choose.
+- Suggest that each feature can become its own GitHub issue, with its own branch.
 
 ## Language
 
